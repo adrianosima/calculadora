@@ -1,0 +1,26 @@
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+footer > section.redes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+footer > section.name {
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-weight: 40px;
+}
+
+a:hover {
+    color: #3333e0;
+    text-decoration: underline;
+}
